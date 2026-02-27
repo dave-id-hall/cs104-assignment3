@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Chromatic Chaos – Reach us by phone, email, or our online form. Visit our store in the NYC Art District." />
+  <title>Contact | Chromatic Chaos</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo-block" aria-label="Chromatic Chaos – Home">
+        <img src="logo-placeholder.svg" alt="Chromatic Chaos spray-can logo" class="logo-img" width="44" height="44" />
+        <span class="logo-text">Chromatic<br /><em>Chaos</em></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list" role="list">
+          <li><a href="index.html"    class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html"  class="nav-link nav-link--active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <ul class="nav-list" role="list">
+      <li><a href="index.html"    class="nav-link">Home</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="contact.html"  class="nav-link nav-link--active" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- Page Hero -->
+    <section class="hero hero--short" aria-labelledby="contact-page-heading">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob--cyan"></span>
+        <span class="blob blob--pink"></span>
+      </div>
+      <div class="hero-content container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb__sep" aria-hidden="true">›</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <p class="hero-eyebrow">Reach Out</p>
+        <h1 id="contact-page-heading" class="hero-title" style="font-size:clamp(3rem,9vw,7rem);">
+          Get in<br /><span class="hero-title--accent">Touch</span>
+        </h1>
+        <p class="hero-subtitle">
+          Questions, workshop bookings, bulk orders — we are all ears. Expect a reply within one business day.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Grid -->
+    <section class="contact-section section" aria-labelledby="contact-info-heading">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Left: Info -->
+          <div class="contact-info">
+            <h2 id="contact-info-heading" class="section-title" style="font-size:clamp(1.8rem,3.5vw,2.6rem);">Find Us</h2>
+
+            <div class="contact-info-item">
+              <span class="contact-info-label">Address</span>
+              <address class="contact-info-value" style="font-style:normal;">
+                142 Warehouse Row<br />Art District, New York, NY 10001
+              </address>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="contact-info-label">Phone</span>
+              <p class="contact-info-value">
+                <a href="tel:+12125550199">(212) 555-0199</a>
+              </p>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="contact-info-label">Email</span>
+              <p class="contact-info-value">
+                <a href="mailto:hello@chromaticchaos.com">hello@chromaticchaos.com</a>
+              </p>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="contact-info-label">Store Hours</span>
+              <dl class="hours-list">
+                <div class="hours-item">
+                  <dt class="hours-day">Mon – Fri</dt>
+                  <dd>10:00 AM – 7:00 PM</dd>
+                </div>
+                <div class="hours-item">
+                  <dt class="hours-day">Saturday</dt>
+                  <dd>9:00 AM – 8:00 PM</dd>
+                </div>
+                <div class="hours-item">
+                  <dt class="hours-day">Sunday</dt>
+                  <dd>11:00 AM – 5:00 PM</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="map-placeholder" role="img" aria-label="Map placeholder – 142 Warehouse Row, Art District, NYC">
+              <span class="map-placeholder__icon" aria-hidden="true">📍</span>
+              <p>142 Warehouse Row, Art District, NYC</p>
+              <p style="font-size:0.78rem;opacity:0.6;">(Map embed would appear here)</p>
+            </div>
+          </div>
+
+          <!-- Right: Form -->
+          <!--
+            validate.js targets this wrapper by id="contact-form-wrap".
+            On successful submit it replaces the form contents
+            with a success panel — no page reload.
+          -->
+          <div class="contact-form-wrap" id="contact-form-wrap">
+            <h2 class="form-title">Send a Message</h2>
+
+            <form
+              class="contact-form"
+              id="contact-form"
+              novalidate
+              aria-label="Contact form"
+            >
+              <!--
+                validate.js injects error <span> elements directly
+                after each input and removes them when errors clear.
+                It also injects a summary error banner at the top
+                of the form if the user tries to submit with errors.
+              -->
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="first-name" class="form-label">
+                    First Name <span class="req" aria-label="required">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="first-name"
+                    name="first-name"
+                    class="form-input"
+                    autocomplete="given-name"
+                    placeholder="e.g. Jordan"
+                    required
+                    aria-required="true"
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="last-name" class="form-label">
+                    Last Name <span class="req" aria-label="required">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="last-name"
+                    name="last-name"
+                    class="form-input"
+                    autocomplete="family-name"
+                    placeholder="e.g. Rivera"
+                    required
+                    aria-required="true"
+                  />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="email" class="form-label">
+                  Email Address <span class="req" aria-label="required">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  required
+                  aria-required="true"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="phone" class="form-label">
+                  Phone Number <span style="font-weight:400;opacity:0.7;">(optional)</span>
+                </label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-input"
+                  autocomplete="tel"
+                  placeholder="(212) 555-0000"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="subject" class="form-label">
+                  Reason for Contact <span class="req" aria-label="required">*</span>
+                </label>
+                <select id="subject" name="subject" class="form-select" required aria-required="true">
+                  <option value="" disabled selected>Select a topic…</option>
+                  <option value="general">General Question</option>
+                  <option value="workshop">Workshop Enrollment</option>
+                  <option value="bulk">Bulk / Trade Order</option>
+                  <option value="starter-kit">Custom Starter Kit</option>
+                  <option value="feedback">Feedback or Complaint</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="message" class="form-label">
+                  Message <span class="req" aria-label="required">*</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-textarea"
+                  rows="5"
+                  placeholder="Tell us what you're working on or what you need…"
+                  required
+                  aria-required="true"
+                ></textarea>
+                <!--
+                  validate.js injects a character counter <p>
+                  right after this textarea via insertAdjacentElement.
+                -->
+              </div>
+
+              <div class="form-check">
+                <input type="checkbox" id="newsletter" name="newsletter" class="form-checkbox" />
+                <label for="newsletter" class="form-check-label">
+                  Subscribe me to the Chromatic Chaos newsletter for supply drops, workshop news, and artist spotlights. No spam, ever.
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+
+              <p class="form-note" aria-hidden="true">
+                <span class="req">*</span> Required fields. We never share your information with third parties.
+              </p>
+
+            </form>
+          </div>
+          <!-- /contact-form-wrap -->
+
+        </div>
+      </div>
+    </section>
+
+    <section class="cta section" aria-labelledby="cta-contact-heading">
+      <div class="container cta-inner">
+        <h2 id="cta-contact-heading" class="cta-title">Prefer to Talk Live?</h2>
+        <p class="cta-text">Call us at <strong>(212) 555-0199</strong> during store hours — we love talking art.</p>
+        <div class="cta-actions">
+          <a href="services.html" class="btn btn--yellow">Browse Services</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-block">
+          <p class="footer-logo-text">Chromatic<br /><em>Chaos</em></p>
+          <p class="footer-tagline">Premium street art supplies for artists who refuse to be ordinary.</p>
+          <div class="footer-social">
+            <a href="#" class="footer-social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="footer-social-link" aria-label="TikTok">🎵</a>
+            <a href="#" class="footer-social-link" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-col-title">Navigate</p>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html"    class="footer-link">Home</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="contact.html"  class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-title">Services</p>
+          <ul class="footer-links" role="list">
+            <li><a href="services.html" class="footer-link">Spray Paint</a></li>
+            <li><a href="services.html" class="footer-link">Markers &amp; Inks</a></li>
+            <li><a href="services.html" class="footer-link">Workshops</a></li>
+            <li><a href="services.html" class="footer-link">Starter Kits</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-title">Visit Us</p>
+          <address class="footer-links" style="font-style:normal;">
+            <p class="footer-link">142 Warehouse Row</p>
+            <p class="footer-link">Art District, NY 10001</p>
+            <a href="tel:+12125550199" class="footer-link">(212) 555-0199</a>
+            <a href="mailto:hello@chromaticchaos.com" class="footer-link">hello@chromaticchaos.com</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Chromatic Chaos. All rights reserved.</p>
+        <nav class="footer-legal" aria-label="Legal links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: nav (shared), then validate (page-specific) -->
+  <script src="nav.js"></script>
+  <script src="validate.js"></script>
+</body>
+</html>

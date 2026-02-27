@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chromatic Chaos services and artist gallery – spray paint, markers, workshops, starter kits, and more." />
+  <title>Services &amp; Gallery | Chromatic Chaos</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo-block" aria-label="Chromatic Chaos – Home">
+        <img src="logo-placeholder.svg" alt="Chromatic Chaos spray-can logo" class="logo-img" width="44" height="44" />
+        <span class="logo-text">Chromatic<br /><em>Chaos</em></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list" role="list">
+          <li><a href="index.html"    class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link nav-link--active" aria-current="page">Services</a></li>
+          <li><a href="contact.html"  class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <ul class="nav-list" role="list">
+      <li><a href="index.html"    class="nav-link">Home</a></li>
+      <li><a href="services.html" class="nav-link nav-link--active" aria-current="page">Services</a></li>
+      <li><a href="contact.html"  class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- Page Hero -->
+    <section class="hero hero--short" aria-labelledby="services-page-heading">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob--pink"></span>
+        <span class="blob blob--green"></span>
+      </div>
+      <div class="hero-content container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb__sep" aria-hidden="true">›</span>
+          <span aria-current="page">Services</span>
+        </nav>
+        <p class="hero-eyebrow">What We Do</p>
+        <h1 id="services-page-heading" class="hero-title" style="font-size:clamp(3rem,9vw,7rem);">
+          Services &amp;<br /><span class="hero-title--accent">Gallery</span>
+        </h1>
+        <p class="hero-subtitle">
+          From beginner kits to pro-grade supplies — plus a showcase of work created with our products.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== DYNAMIC IMAGE GALLERY ===== -->
+    <!--
+      The gallery section below is populated entirely by gallery.js.
+      The #gallery-filters div and #gallery-grid ul start empty —
+      JavaScript builds all buttons and cards via DOM manipulation.
+    -->
+    <section class="section" style="background:var(--color-bg);" aria-labelledby="gallery-heading">
+      <div class="container">
+        <span class="section-tag section-tag--cyan">Artist Showcase</span>
+        <h2 id="gallery-heading" class="section-title">Gallery</h2>
+        <p class="body-text" style="max-width:600px; margin-bottom:2rem;">
+          Work created by our workshop students and local artists using supplies from our store.
+          Click any piece to see details.
+        </p>
+
+        <!-- Filter buttons injected here by gallery.js -->
+        <div class="gallery-controls">
+          <div
+            id="gallery-filters"
+            role="group"
+            aria-label="Filter gallery by category"
+          >
+            <!-- Built dynamically by gallery.js -->
+          </div>
+          <p id="gallery-count" aria-live="polite" aria-atomic="true"></p>
+        </div>
+
+        <!-- Cards injected here by gallery.js -->
+        <div
+          id="gallery-grid"
+          role="list"
+          aria-label="Gallery of artwork"
+          aria-live="polite"
+          aria-atomic="false"
+        >
+          <!-- Built dynamically by gallery.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Services List -->
+    <section class="services-page section" aria-labelledby="all-services-heading">
+      <div class="container">
+        <span class="section-tag">What's in Store</span>
+        <h2 id="all-services-heading" class="section-title">All Products &amp; Services</h2>
+        <ul class="services-full-list" role="list">
+          <li class="svc-card">
+            <span class="svc-card__icon" aria-hidden="true">🎨</span>
+            <h3 class="svc-card__name">Spray Paint &amp; Caps</h3>
+            <p class="svc-card__desc">200+ professional-grade cans. Fat, skinny, outline, and specialty caps all in stock.</p>
+            <p class="svc-card__price">Cans from $6.99 · Caps from $0.99</p>
+          </li>
+          <li class="svc-card">
+            <span class="svc-card__icon" aria-hidden="true">🖌️</span>
+            <h3 class="svc-card__name">Markers &amp; Inks</h3>
+            <p class="svc-card__desc">Mop markers, paint pens, OTR inks, and custom refill colors. UV-resistant formulas available.</p>
+            <p class="svc-card__price">Markers from $4.99 · Inks from $9.99</p>
+          </li>
+          <li class="svc-card">
+            <span class="svc-card__icon" aria-hidden="true">🧱</span>
+            <h3 class="svc-card__name">Canvas &amp; Surfaces</h3>
+            <p class="svc-card__desc">Wood panels, canvas rolls, sketch rolls, and weather-resistant outdoor boards.</p>
+            <p class="svc-card__price">Panels from $12.99 · Rolls from $29.99</p>
+          </li>
+          <li class="svc-card">
+            <span class="svc-card__icon" aria-hidden="true">🎭</span>
+            <h3 class="svc-card__name">Stencils &amp; Masks</h3>
+            <p class="svc-card__desc">Pre-cut stencils, blank Mylar sheets, liquid masking, and adhesive film.</p>
+            <p class="svc-card__price">Pre-cut from $3.99 · Mylar from $7.99</p>
+          </li>
+          <li class="svc-card">
+            <span class="svc-card__icon" aria-hidden="true">🧑‍🎓</span>
+            <h3 class="svc-card__name">Workshops &amp; Classes</h3>
+            <p class="svc-card__desc">Weekend sessions — beginner to advanced. All materials included. Color theory, lettering, and mural composition.</p>
+            <p class="svc-card__price">Beginner $49 · Intermediate $69 · Advanced $89</p>
+          </li>
+          <li class="svc-card">
+            <span class="svc-card__icon" aria-hidden="true">📦</span>
+            <h3 class="svc-card__name">Custom Starter Kits</h3>
+            <p class="svc-card__desc">Hand-picked kits tailored to your skill and style. Ship in branded packaging — perfect as gifts.</p>
+            <p class="svc-card__price">Kits from $39.99</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Brands Strip -->
+    <section class="brands-strip" aria-labelledby="brands-heading">
+      <div class="container">
+        <span class="section-tag section-tag--cyan" id="brands-heading">Brands We Carry</span>
+        <div class="brands-grid" role="list" aria-label="Brands in stock">
+          <span class="brand-pill" role="listitem">Montana Cans</span>
+          <span class="brand-pill" role="listitem">Ironlak</span>
+          <span class="brand-pill" role="listitem">Molotow</span>
+          <span class="brand-pill" role="listitem">Posca</span>
+          <span class="brand-pill" role="listitem">Krylon</span>
+          <span class="brand-pill" role="listitem">Liquitex</span>
+          <span class="brand-pill" role="listitem">OTR</span>
+          <span class="brand-pill" role="listitem">Grog</span>
+          <span class="brand-pill" role="listitem">Clash</span>
+          <span class="brand-pill" role="listitem">Loop Colors</span>
+          <span class="brand-pill" role="listitem">Rust-Oleum</span>
+          <span class="brand-pill" role="listitem">Winsor &amp; Newton</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workshop Pricing -->
+    <section class="pricing section" aria-labelledby="pricing-heading">
+      <div class="container">
+        <span class="section-tag">Workshop Enrollment</span>
+        <h2 id="pricing-heading" class="section-title section-title--center">Choose Your Level</h2>
+        <div class="pricing-grid">
+          <article class="pricing-card" aria-label="Beginner workshop">
+            <h3 class="pricing-card__name">Beginner</h3>
+            <p class="pricing-card__price">$49<span> / session</span></p>
+            <p class="pricing-card__desc">Perfect for first-timers. No experience needed.</p>
+            <ul class="pricing-features" role="list">
+              <li class="pricing-feature">3-hour Saturday workshop</li>
+              <li class="pricing-feature">All materials included</li>
+              <li class="pricing-feature">Can control basics</li>
+              <li class="pricing-feature">Simple lettering &amp; fills</li>
+              <li class="pricing-feature">Take your piece home</li>
+            </ul>
+            <a href="contact.html" class="btn btn--outline" style="margin-top:0.5rem;">Enroll Now</a>
+          </article>
+          <article class="pricing-card pricing-card--featured" aria-label="Intermediate workshop – Most Popular">
+            <h3 class="pricing-card__name">Intermediate</h3>
+            <p class="pricing-card__price">$69<span> / session</span></p>
+            <p class="pricing-card__desc">Step up your style. For artists with some spray experience.</p>
+            <ul class="pricing-features" role="list">
+              <li class="pricing-feature">5-hour Sunday workshop</li>
+              <li class="pricing-feature">All materials included</li>
+              <li class="pricing-feature">Advanced caps &amp; fades</li>
+              <li class="pricing-feature">Stencil layering</li>
+              <li class="pricing-feature">Color theory deep-dive</li>
+              <li class="pricing-feature">Take your piece home</li>
+            </ul>
+            <a href="contact.html" class="btn btn--primary" style="margin-top:0.5rem;">Enroll Now</a>
+          </article>
+          <article class="pricing-card" aria-label="Advanced workshop">
+            <h3 class="pricing-card__name">Advanced</h3>
+            <p class="pricing-card__price">$89<span> / session</span></p>
+            <p class="pricing-card__desc">Mural-scale work and professional finishing.</p>
+            <ul class="pricing-features" role="list">
+              <li class="pricing-feature">Full-day Saturday</li>
+              <li class="pricing-feature">All materials included</li>
+              <li class="pricing-feature">Mural composition</li>
+              <li class="pricing-feature">Outdoor safety protocols</li>
+              <li class="pricing-feature">Portfolio documentation</li>
+              <li class="pricing-feature">Guest artist critique</li>
+            </ul>
+            <a href="contact.html" class="btn btn--outline" style="margin-top:0.5rem;">Enroll Now</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ACCORDION ===== -->
+    <!--
+      FAQ answers are hidden by default.
+      nav.js reveals each answer by toggling .open on the .faq-item
+      and setting aria-expanded on the button — all via DOM manipulation.
+    -->
+    <section class="faq section" aria-labelledby="faq-heading">
+      <div class="container">
+        <span class="section-tag">Common Questions</span>
+        <h2 id="faq-heading" class="section-title section-title--center">FAQ</h2>
+        <ul class="faq-list" role="list">
+
+          <li class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1" type="button">
+              Do you ship internationally?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div id="faq-answer-1" class="faq-answer" role="region" aria-labelledby="faq-q-1">
+              <div class="faq-answer-inner">
+                Yes! We ship to over 40 countries. International orders over $150 qualify for free shipping.
+                Note that aerosol spray cans must ship by ground internationally due to transport regulations —
+                delivery typically takes 7–14 business days.
+              </div>
+            </div>
+          </li>
+
+          <li class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2" type="button">
+              Can I bring a beginner friend to an Intermediate workshop?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div id="faq-answer-2" class="faq-answer" role="region" aria-labelledby="faq-q-2">
+              <div class="faq-answer-inner">
+                We recommend beginners start with our Beginner session first to build foundational skills.
+                If you think they can keep up, send us a note via the contact form and we will chat about the best fit.
+              </div>
+            </div>
+          </li>
+
+          <li class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3" type="button">
+              Do you offer discounts for students or bulk orders?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div id="faq-answer-3" class="faq-answer" role="region" aria-labelledby="faq-q-3">
+              <div class="faq-answer-inner">
+                Students with valid ID get 15% off in-store every day. For bulk orders (schools, community projects,
+                businesses) contact us at hello@chromaticchaos.com for a custom quote — tiered pricing starts at
+                10% off on orders over $300.
+              </div>
+            </div>
+          </li>
+
+          <li class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4" type="button">
+              Are custom starter kits available same-day?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div id="faq-answer-4" class="faq-answer" role="region" aria-labelledby="faq-q-4">
+              <div class="faq-answer-inner">
+                In-store kits can usually be assembled within an hour if stock permits. For online orders, allow
+                1–2 business days for packing. You can add special instructions in the order notes at checkout.
+              </div>
+            </div>
+          </li>
+
+          <li class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5" type="button">
+              What is your return policy?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div id="faq-answer-5" class="faq-answer" role="region" aria-labelledby="faq-q-5">
+              <div class="faq-answer-inner">
+                Unopened products can be returned within 30 days for a full refund or store credit. We do not accept
+                returns on opened aerosols or custom-mixed inks. Workshop enrollment is refundable up to 48 hours
+                before the session start time.
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta section" aria-labelledby="cta-services-heading">
+      <div class="container cta-inner">
+        <h2 id="cta-services-heading" class="cta-title">Questions? We Are Here.</h2>
+        <p class="cta-text">Reach out anytime — supplies, workshops, or just to talk art.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn--yellow">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-block">
+          <p class="footer-logo-text">Chromatic<br /><em>Chaos</em></p>
+          <p class="footer-tagline">Premium street art supplies for artists who refuse to be ordinary.</p>
+          <div class="footer-social">
+            <a href="#" class="footer-social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="footer-social-link" aria-label="TikTok">🎵</a>
+            <a href="#" class="footer-social-link" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-col-title">Navigate</p>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html"    class="footer-link">Home</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="contact.html"  class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-title">Services</p>
+          <ul class="footer-links" role="list">
+            <li><a href="services.html" class="footer-link">Spray Paint</a></li>
+            <li><a href="services.html" class="footer-link">Markers &amp; Inks</a></li>
+            <li><a href="services.html" class="footer-link">Workshops</a></li>
+            <li><a href="services.html" class="footer-link">Starter Kits</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-title">Visit Us</p>
+          <address class="footer-links" style="font-style:normal;">
+            <p class="footer-link">142 Warehouse Row</p>
+            <p class="footer-link">Art District, NY 10001</p>
+            <a href="tel:+12125550199" class="footer-link">(212) 555-0199</a>
+            <a href="mailto:hello@chromaticchaos.com" class="footer-link">hello@chromaticchaos.com</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Chromatic Chaos. All rights reserved.</p>
+        <nav class="footer-legal" aria-label="Legal links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: nav first (shared), then gallery (page-specific) -->
+  <script src="nav.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>
